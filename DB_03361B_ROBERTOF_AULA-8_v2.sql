@@ -25,7 +25,7 @@ CREATE TABLE Vendas_Padaria (
         data_venda DATE
 );
 
--- "INSERIR" "REGISTORS NAS" [tabelas]
+-- "INSERIR REGISTROS NAS [tabelas]"
 INSERT INTO Produtos_Padaria (nome, preco) VALUES
 	("Bolo de fubá", "45.89"),
     ("Bolo de chocolate", "54.98"),
